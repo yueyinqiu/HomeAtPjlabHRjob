@@ -3,8 +3,8 @@
     enable = true;
 
     settings = {
-      defaultProvider = "tensoris";
-      defaultModel = "deepseek-v4-pro-0813";
+      defaultProvider = "intern-ai";
+      defaultModel = "deepseek-v4.1-flash-1017";
       defaultThinkingLevel = "low";
 
       retry = {
