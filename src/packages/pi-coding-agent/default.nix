@@ -14,20 +14,23 @@
 
     models = {
       providers = {
-        "tensoris" = {
-          baseUrl = "https://api.tensoris.ai/v1";
+        "intern-ai" = {
+          baseUrl = "https://discovery-api.intern-ai.org.cn/v1";
           api = "openai-completions";
           compat = {
             supportsDeveloperRole = false;
           };
           models = [
             {
-              id = "deepseek-v4-pro-0813";
-              name = "deepseek-v4-pro-0813";
+              id = "deepseek-v4.1-flash-1017";
+              name = "deepseek-v4.1-flash-1017";
               contextWindow = 900000;
               maxTokens = 384000;
               reasoning = true;
-              input = [ "text" ];
+              input = [
+                "text"
+                "image"
+              ];
             }
           ];
         };
